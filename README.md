@@ -15,4 +15,4 @@ Seemin
 Maryan
 
 **Repositories Associated**
-- clone: 
+- cloned locally : /Users/maryan/Documents/GitHub/clone/comp120_assignment3
